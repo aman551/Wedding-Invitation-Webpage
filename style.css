@@ -1,0 +1,186 @@
+/* Reset default margin/padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.you {
+  font-family: 'Great Vibes', cursive;
+  font-size: 40px;
+}
+.radha{
+ mix-blend-mode: multiply;
+ color: #d2691e;
+
+}
+
+
+/* Body setup */
+body {
+  font-family: 'Georgia', serif;
+  background: url(https://img.freepik.com/premium-photo/abstract-yellow-watercolor-stain-with-paper-texture-background-template-invitation-card-greeting-card-wedding-card_364465-1670.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  color: #222;
+  line-height: 1.6;
+  padding: 20px;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Header */
+header img {
+  width: 180px;
+  mix-blend-mode: multiply;
+  margin-bottom: 10px;
+}
+
+.you {
+  font-weight: bold;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 28px;
+  color: #8B0000;
+  text-shadow: 1px 1px 2px #fff;
+}
+
+.join {
+  font-weight: bold;
+  font-size: 18px;
+  color: darkred;
+}
+
+/* Couple Section */
+.couple {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* space between columns */
+  margin: 40px 0;
+  flex-wrap: nowrap; /* wrap off, side by side */
+}
+
+.groom, .bride {
+  border-radius: 15px;
+  padding: 20px;
+  background: linear-gradient(145deg, #fff0f5, #ffe4e1);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 250px; /* fixed width for perfect alignment */
+ mix-blend-mode: multiply;
+}
+
+.groom h2, .bride h2 {
+  font-size: 22px;
+  color: #d2691e;
+  margin-bottom: 8px;
+  
+}
+
+.groom p, .bride p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.4;
+}
+
+.weds {
+  font-size: 26px;
+  color: black;
+  text-align: center;
+  margin: 0 10px;
+  white-space: nowrap; /* prevent wrap */
+}
+
+
+/* Couple Photo */
+.img {
+  width: 200px;
+  max-width: 90%;
+  margin: 20px auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+   mix-blend-mode: multiply;
+}
+
+/* Invitation Text */
+.invites {
+  margin: 20px 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: darkred;
+   mix-blend-mode: multiply;
+}
+
+
+/* Venue */
+.venue {
+  background: rgba(255, 255, 240, 0.9);
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-size: 18px;
+  mix-blend-mode: multiply;
+}
+
+/* Wedding Menu */
+.menu {
+  font-weight: bold;
+  font-size: 22px;
+  margin: 20px 0;
+  color: #8B0000;
+  text-shadow: 1px 1px 2px #fff;
+}
+.kids{
+  color: #8B0000;
+}
+span{
+  color: brown;
+}
+
+section h3 {
+  margin: 10px 0 5px;
+  font-size: 20px;
+  color: #333;
+}
+
+section p {
+  font-size: 17px;
+  color: #444;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  border-top: 2px solid #333;
+  font-family: 'Times New Roman', Times, serif;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 8px;
+   mix-blend-mode: multiply;
+}
+
+.footer-box {
+  display: flex;
+  justify-content: space-between; /* left-right set */
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.left-side {
+  flex: 1;
+  text-align: left;
+  font-size: 16px;
+  color: #222;
+  font-weight: bold;
+}
+
+.right-side {
+  flex: 1;
+  text-align: right;
+  font-size: 16px;
+  color: #222;
+  font-weight: bold;
+}
